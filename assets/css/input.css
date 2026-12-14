@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@font-face {
+    font-family: "font1";
+    src: url(../font/Vazirmatn-Medium.ttf);
+}
+@font-face {
+    font-family: "font2";
+    src: url(../font/Vazirmatn-Regular.ttf);
+}
+@font-face {
+    font-family: "font3";
+    src: url(../font/Jost-MediumItalic.ttf);
+}
+.font0{
+    font-family: font1;
+}
+.font1{
+    font-family: font3;
+}
+
+.dark{
+    background-color: rgb(36, 36, 36);
+    color: white;
+}
+
+html {
+    scroll-behavior: smooth;
+}
