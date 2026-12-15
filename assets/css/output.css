@@ -300,6 +300,9 @@
   .h-\[2\.5px\] {
     height: 2.5px;
   }
+  .h-\[2px\] {
+    height: 2px;
+  }
   .h-\[16px\] {
     height: 16px;
   }
@@ -329,6 +332,9 @@
   }
   .h-\[65px\] {
     height: 65px;
+  }
+  .h-\[px\] {
+    height: px;
   }
   .h-auto {
     height: auto;
