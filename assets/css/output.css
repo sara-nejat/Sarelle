@@ -207,32 +207,8 @@
   .relative {
     position: relative;
   }
-  .-inset-e-2 {
-    inset-inline-end: calc(var(--spacing) * -2);
-  }
-  .-inset-e-3 {
-    inset-inline-end: calc(var(--spacing) * -3);
-  }
-  .-inset-e-\[1px\] {
-    inset-inline-end: calc(1px * -1);
-  }
-  .-inset-e-\[2px\] {
-    inset-inline-end: calc(2px * -1);
-  }
-  .-inset-e-\[3px\] {
-    inset-inline-end: calc(3px * -1);
-  }
-  .-inset-e-\[4\.5px\] {
-    inset-inline-end: calc(4.5px * -1);
-  }
   .-inset-e-\[4px\] {
     inset-inline-end: calc(4px * -1);
-  }
-  .-inset-e-\[5px\] {
-    inset-inline-end: calc(5px * -1);
-  }
-  .-inset-e-\[25px\] {
-    inset-inline-end: calc(25px * -1);
   }
   .end-2 {
     inset-inline-end: calc(var(--spacing) * 2);
@@ -240,20 +216,8 @@
   .-top-1 {
     top: calc(var(--spacing) * -1);
   }
-  .-top-1\.5 {
-    top: calc(var(--spacing) * -1.5);
-  }
   .-top-2 {
     top: calc(var(--spacing) * -2);
-  }
-  .-top-2\.5 {
-    top: calc(var(--spacing) * -2.5);
-  }
-  .-top-3 {
-    top: calc(var(--spacing) * -3);
-  }
-  .-top-4 {
-    top: calc(var(--spacing) * -4);
   }
   .top-1 {
     top: var(--spacing);
@@ -315,23 +279,11 @@
   .table {
     display: table;
   }
-  .h-1 {
-    height: var(--spacing);
-  }
-  .h-2 {
-    height: calc(var(--spacing) * 2);
-  }
-  .h-2\.5 {
-    height: calc(var(--spacing) * 2.5);
-  }
   .h-3 {
     height: calc(var(--spacing) * 3);
   }
   .h-4 {
     height: calc(var(--spacing) * 4);
-  }
-  .h-5 {
-    height: calc(var(--spacing) * 5);
   }
   .h-7 {
     height: calc(var(--spacing) * 7);
@@ -339,32 +291,23 @@
   .h-8 {
     height: calc(var(--spacing) * 8);
   }
-  .h-9 {
-    height: calc(var(--spacing) * 9);
-  }
   .h-12 {
     height: calc(var(--spacing) * 12);
   }
   .h-12\.5 {
     height: calc(var(--spacing) * 12.5);
   }
-  .h-16 {
-    height: calc(var(--spacing) * 16);
-  }
-  .h-20 {
-    height: calc(var(--spacing) * 20);
-  }
-  .h-28 {
-    height: calc(var(--spacing) * 28);
-  }
   .h-\[2\.5px\] {
     height: 2.5px;
   }
-  .h-\[16\] {
-    height: 16;
-  }
   .h-\[16px\] {
     height: 16px;
+  }
+  .h-\[20px\] {
+    height: 20px;
+  }
+  .h-\[24px\] {
+    height: 24px;
   }
   .h-\[30px\] {
     height: 30px;
@@ -375,6 +318,15 @@
   .h-\[40px\] {
     height: 40px;
   }
+  .h-\[45px\] {
+    height: 45px;
+  }
+  .h-\[50px\] {
+    height: 50px;
+  }
+  .h-\[60px\] {
+    height: 60px;
+  }
   .h-\[65px\] {
     height: 65px;
   }
@@ -384,29 +336,14 @@
   .h-full {
     height: 100%;
   }
-  .w-1 {
-    width: var(--spacing);
-  }
-  .w-2 {
-    width: calc(var(--spacing) * 2);
-  }
-  .w-2\.5 {
-    width: calc(var(--spacing) * 2.5);
-  }
   .w-3 {
     width: calc(var(--spacing) * 3);
   }
   .w-4 {
     width: calc(var(--spacing) * 4);
   }
-  .w-5 {
-    width: calc(var(--spacing) * 5);
-  }
   .w-7 {
     width: calc(var(--spacing) * 7);
-  }
-  .w-8 {
-    width: calc(var(--spacing) * 8);
   }
   .w-10 {
     width: calc(var(--spacing) * 10);
@@ -417,20 +354,20 @@
   .w-12\.5 {
     width: calc(var(--spacing) * 12.5);
   }
-  .w-\[16\] {
-    width: 16;
-  }
   .w-\[16px\] {
     width: 16px;
+  }
+  .w-\[20px\] {
+    width: 20px;
+  }
+  .w-\[24px\] {
+    width: 24px;
   }
   .w-\[40px\] {
     width: 40px;
   }
   .w-\[120px\] {
     width: 120px;
-  }
-  .w-\[130px\] {
-    width: 130px;
   }
   .w-\[290px\] {
     width: 290px;
@@ -440,9 +377,6 @@
   }
   .w-auto {
     width: auto;
-  }
-  .w-fit {
-    width: fit-content;
   }
   .w-full {
     width: 100%;
@@ -466,9 +400,6 @@
   }
   .flex-col {
     flex-direction: column;
-  }
-  .flex-row {
-    flex-direction: row;
   }
   .flex-wrap {
     flex-wrap: wrap;
@@ -500,23 +431,8 @@
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
-  .gap-28 {
-    gap: calc(var(--spacing) * 28);
-  }
-  .gap-x-1 {
-    column-gap: var(--spacing);
-  }
   .gap-x-3 {
     column-gap: calc(var(--spacing) * 3);
-  }
-  .gap-x-7 {
-    column-gap: calc(var(--spacing) * 7);
-  }
-  .gap-y-3 {
-    row-gap: calc(var(--spacing) * 3);
-  }
-  .gap-y-7 {
-    row-gap: calc(var(--spacing) * 7);
   }
   .overflow-hidden {
     overflow: hidden;
@@ -569,17 +485,11 @@
   .bg-\[\#8d0d0d\] {
     background-color: #8d0d0d;
   }
-  .bg-\[\#290606\] {
-    background-color: #290606;
-  }
   .bg-\[\#720303\] {
     background-color: #720303;
   }
   .bg-\[\#961212\] {
     background-color: #961212;
-  }
-  .bg-\[\#\] {
-    background-color: #;
   }
   .bg-\[\#ece7e754\] {
     background-color: #ece7e754;
@@ -602,12 +512,6 @@
   .p-1 {
     padding: var(--spacing);
   }
-  .p-1\.5 {
-    padding: calc(var(--spacing) * 1.5);
-  }
-  .p-2 {
-    padding: calc(var(--spacing) * 2);
-  }
   .p-4 {
     padding: calc(var(--spacing) * 4);
   }
@@ -616,12 +520,6 @@
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
-  }
-  .px-4 {
-    padding-inline: calc(var(--spacing) * 4);
-  }
-  .py-1 {
-    padding-block: var(--spacing);
   }
   .ps-4 {
     padding-inline-start: calc(var(--spacing) * 4);
@@ -647,10 +545,6 @@
     font-size: var(--text-base);
     line-height: var(--tw-leading, var(--text-base--line-height));
   }
-  .text-sm {
-    font-size: var(--text-sm);
-    line-height: var(--tw-leading, var(--text-sm--line-height));
-  }
   .text-xl {
     font-size: var(--text-xl);
     line-height: var(--tw-leading, var(--text-xl--line-height));
@@ -658,9 +552,6 @@
   .text-xs {
     font-size: var(--text-xs);
     line-height: var(--tw-leading, var(--text-xs--line-height));
-  }
-  .text-\[5px\] {
-    font-size: 5px;
   }
   .text-\[8px\] {
     font-size: 8px;
@@ -718,40 +609,8 @@
   .\[clip-path\:polygon\(100\%_0\,0_50\%\,100\%_100\%\)\] {
     clip-path: polygon(100% 0,0 50%,100% 100%);
   }
-  :is(.\*\:text-base > *) {
-    font-size: var(--text-base);
-    line-height: var(--tw-leading, var(--text-base--line-height));
-  }
-  :is(.\*\:text-xl > *) {
-    font-size: var(--text-xl);
-    line-height: var(--tw-leading, var(--text-xl--line-height));
-  }
-  :is(.\*\:text-\[1px\] > *) {
-    font-size: 1px;
-  }
-  :is(.\*\:text-\[5px\] > *) {
-    font-size: 5px;
-  }
-  :is(.\*\:text-\[10px\] > *) {
-    font-size: 10px;
-  }
-  :is(.\*\:text-\[12px\] > *) {
-    font-size: 12px;
-  }
   :is(.\*\:text-\[13px\] > *) {
     font-size: 13px;
-  }
-  :is(.\*\:text-\[15px\] > *) {
-    font-size: 15px;
-  }
-  :is(.\*\:text-\[20px\] > *) {
-    font-size: 20px;
-  }
-  :is(.\*\:text-\[20\] > *) {
-    color: 20;
-  }
-  :is(.\*\:text-\[px\] > *) {
-    color: px;
   }
   :is(.\*\:transition-all > *) {
     transition-property: all;
@@ -807,9 +666,6 @@
     .md\:h-5 {
       height: calc(var(--spacing) * 5);
     }
-    .md\:h-6 {
-      height: calc(var(--spacing) * 6);
-    }
     .md\:h-9 {
       height: calc(var(--spacing) * 9);
     }
@@ -821,9 +677,6 @@
     }
     .md\:w-5 {
       width: calc(var(--spacing) * 5);
-    }
-    .md\:w-6 {
-      width: calc(var(--spacing) * 6);
     }
     .md\:w-9 {
       width: calc(var(--spacing) * 9);
@@ -839,10 +692,6 @@
     }
     .md\:pe-12 {
       padding-inline-end: calc(var(--spacing) * 12);
-    }
-    .md\:text-base {
-      font-size: var(--text-base);
-      line-height: var(--tw-leading, var(--text-base--line-height));
     }
     .md\:text-lg {
       font-size: var(--text-lg);
@@ -890,9 +739,6 @@
     .lg\:hidden {
       display: none;
     }
-    .lg\:h-5 {
-      height: calc(var(--spacing) * 5);
-    }
     .lg\:h-6 {
       height: calc(var(--spacing) * 6);
     }
@@ -914,9 +760,6 @@
     .lg\:h-full {
       height: 100%;
     }
-    .lg\:w-5 {
-      width: calc(var(--spacing) * 5);
-    }
     .lg\:w-6 {
       width: calc(var(--spacing) * 6);
     }
@@ -928,9 +771,6 @@
     }
     .lg\:w-\[24px\] {
       width: 24px;
-    }
-    .lg\:w-\[32\] {
-      width: 32;
     }
     .lg\:w-\[32px\] {
       width: 32px;
@@ -953,17 +793,8 @@
     .lg\:flex-1 {
       flex: 1;
     }
-    .lg\:flex-row {
-      flex-direction: row;
-    }
     .lg\:flex-nowrap {
       flex-wrap: nowrap;
-    }
-    .lg\:items-center {
-      align-items: center;
-    }
-    .lg\:justify-between {
-      justify-content: space-between;
     }
     .lg\:gap-5 {
       gap: calc(var(--spacing) * 5);
@@ -990,9 +821,6 @@
     }
     .lg\:text-\[38\.5px\] {
       font-size: 38.5px;
-    }
-    :is(.lg\:\*\:text-\[19px\] > *) {
-      font-size: 19px;
     }
   }
   @media (width >= 80rem) {
