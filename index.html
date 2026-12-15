@@ -13,21 +13,26 @@
 <body class="bg-amber-50/50">
 
     <header>
-        <div class="2xl:container 2xl:mx-auto px-2 flex justify-between items-center gap-2  flex-wrap lg:flex-nowrap pb-4 mt-4 lg:mt-0 lg:pb-0">
+        <div
+            class="2xl:container 2xl:mx-auto px-2 flex justify-between items-center gap-2  flex-wrap lg:flex-nowrap pb-4 mt-4 lg:mt-0 lg:pb-0">
             <button id="btn2" class="lg:hidden">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none"
-                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4 5h16" />
-                        <path d="M4 12h16" />
-                        <path d="M4 19h16" />
-                    </svg>
-                </button>
-            <img src="assets/img/1796817681664.webp" class="w-auto h-28 md:h-28" alt="لوگو سارل">
-            <form role="search" action="/search" method="get" class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full">
+                <svg class="lg:w-[32px] lg:h-[32px] w-[16px] h-[16px]" xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <path d="M4 5h16" />
+                    <path d="M4 12h16" />
+                    <path d="M4 19h16" />
+                </svg>
+            </button>
+
+            <img src="assets/img/1796817681664.webp" class="w-auto h-[36px] md:h-28" alt="لوگو سارل">
+
+            <form role="search" action="/search" method="get"
+                class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full">
 
                 <label for="site-search" class="sr-only">جستجو در محصولات</label>
 
-                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-9 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
+                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-8 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
            placeholder:text-gray-400 outline-none
            focus:ring-2 focus:ring-[#490707ce] transition" />
 
@@ -45,7 +50,7 @@
                 <a href="#">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                        class="w-8 h-8 md:w-9 md:h-9 bg-[#ece7e754] border border-[#cac9c9d7] rounded-full">
+                        class="w-[16px] h-[16px] lg:w-9 lg:h-9 bg-[#ece7e754] border border-[#cac9c9d7] rounded-full">
                         <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
                         <circle cx="12" cy="7" r="4" />
                     </svg>
@@ -53,27 +58,27 @@
                 <a href="#" class="relative">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                         stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                        class="w-8 h-8 md:w-9 md:h-9 bg-[#ece7e754] rounded-full border border-[#cac9c9d7]">
+                        class="w-[16px] h-[16px] lg:w-9 lg:h-9 bg-[#ece7e754] rounded-full border border-[#cac9c9d7]">
                         <path
                             d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z" />
                         <path d="M8 11V6a4 4 0 0 1 8 0v5" />
                     </svg>
                     <span id="span"
-                        class="absolute -top-4 -inset-e-2 font-bold bg-[#ece7e754] border flex justify-center items-center border-[#cac9c9d7] text-[#6b0404] rounded-full w-5 h-5 md:w-6 md:h-6 text-center text-sm md:text-base">0</span>
+                        class="absolute -top-2 -inset-e-[4px] lg:-top-4 lg:-inset-e-2 font-bold bg-[#ece7e754] border flex justify-center items-center border-[#cac9c9d7] text-[#6b0404] rounded-full w-3 h-3 lg:w-6 lg:h-6 text-center text-[8px] lg:text-base">0</span>
                 </a>
 
 
                 <button id="btn1">
                     <svg id="dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-8 h-8 md:w-9 md:h-9 rounded-full">
+                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-[16px] h-[16px] lg:w-9 lg:h-9 rounded-full">
                         <path
                             d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
                     </svg>
 
                     <svg id="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
                         stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
-                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-8 h-8 md:w-9 md:h-9 rounded-full hidden">
+                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-[16px] h-[16px] lg:w-9 lg:h-9 rounded-full hidden">
                         <circle cx="12" cy="12" r="4" />
                         <path d="M12 2v2" />
                         <path d="M12 20v2" />
@@ -86,12 +91,12 @@
                     </svg>
                 </button>
 
-                
+
             </div>
         </div>
 
 
-        <nav id="menu0" class="2xl:container 2xl:mx-auto px-2 overflow-x-hidden hidden  justify-between font0 lg:flex">
+        <nav id="menu0" class="2xl:container 2xl:mx-auto px-2 overflow-x-hidden hidden justify-between font0 lg:flex">
             <p
                 class=" cursor-pointer justify-between items-center p-7 font-bold bg-[#961212] text-white text-xl w-[320px] h-[40px] rounded-full hidden lg:flex lg:w-[260px] xl:w-[280px] mb-4">
                 دسته بندی محصولات
@@ -103,9 +108,9 @@
                 </svg>
             </p>
             <ul
-                class="h-16 gap-x-7 flex  items-center lg:gap-x-9 xl:gap-x-16 2xl:gap-x-20 2xl:w-[78%] md:gap-x-8 w-full lg:w-[73%] xl:w-[76%] *:text-xl lg:*:text-[19px] xl:*:text-[22px] *:hover:text-[#720303] *:transition-all *:duration-300 *:hover:font-bold mb-4">
+                class="lg:h-16 h-12 gap-x-3 lg:gap-x-7 flex items-center lg:gap-x-9 xl:gap-x-16 2xl:gap-x-20 2xl:w-[78%] md:gap-x-8 w-auto lg:w-[73%] xl:w-[76%] *:text-[13px] lg::text-[19px] xl:*:text-[22px] *:hover:text-[#720303] *:transition-all *:duration-300 *:hover:font-bold mb-4">
                 <li id="p1"
-                    class="text-[#720303] border flex justify-center items-center rounded-full h-[40px]  xl:h-[43px] xl:w-[137px] md:p-2 border-[#720303] w-[130px]  font-bold">
+                    class="text-[#720303] border flex justify-center items-center rounded-full lg:h-[40px] h-auto w-auto p-1 lg:p-0 xl:h-[43px] xl:w-[137px] md:p-2 border-[#720303] lg:w-[130px] font-bold">
                     <a href="#">صفحه اصلی</a>
                 </li>
                 <li><a href="#">فروشگاه</a></li>
@@ -117,7 +122,7 @@
         </nav>
     </header>
     <!--main-->
-    <main >
+    <main>
         <section>
             <div class="2xl:container 2xl:mx-auto overflow-hidden px-2 relative ">
 
@@ -126,23 +131,28 @@
 
                 <div class=" flex flex-col items-start gap-3">
 
-                    <h1 class="absolute lg:right-11 right-7 top-[31%] -translate-y-1/2 font0 text-[#720303] xl:text-5xl text-2xl lg:text-[38.5px] md:text-[29px]">
+                    <h1
+                        class="absolute lg:right-11 right-7 top-[31%] -translate-y-1/2 font0 text-[#720303] xl:text-5xl text-2xl lg:text-[38.5px] md:text-[29px]">
                         امضای خاص استایل تو
                     </h1>
 
-                    <div class="absolute md:right-10 lg:right-14 xl:right-20 right-8 top-[45%] lg:top-[45%] xl:top-[48%] 2xl:top-[45%] -translate-y-1/2 flex items-center xl:text-2xl text-base md:text-xl lg:text-xl gap-3">
+                    <div
+                        class="absolute md:right-10 lg:right-14 xl:right-20 right-8 top-[45%] lg:top-[45%] xl:top-[48%] 2xl:top-[45%] -translate-y-1/2 flex items-center xl:text-2xl text-base md:text-xl lg:text-xl gap-3">
 
-                        <span class="xl:w-24 lg:w-20 w-10 h-[2.5px] lg:h-[3px] bg-[#720303] [clip-path:polygon(0_0,100%_50%,0_100%)]"></span>
+                        <span
+                            class="xl:w-24 lg:w-20 w-10 h-[2.5px] lg:h-[3px] bg-[#720303] [clip-path:polygon(0_0,100%_50%,0_100%)]"></span>
 
                         <h2 class="font1 text-[#720303]">
                             Gallery Sarelle
                         </h2>
 
-                        <span class="xl:w-24 lg:w-20 w-10 h-[2.5px] lg:h-[3px] bg-[#720303] [clip-path:polygon(100%_0,0_50%,100%_100%)]"></span>
+                        <span
+                            class="xl:w-24 lg:w-20 w-10 h-[2.5px] lg:h-[3px] bg-[#720303] [clip-path:polygon(100%_0,0_50%,100%_100%)]"></span>
 
                     </div>
 
-                    <button class="xl:w-[175px] lg:w-[155px] lg:h-[40px] w-[120px] bg-[#8d0d0d] text-white rounded-full h-[30px] xl:h-[45px] flex items-center justify-center gap-1 absolute right-18.75 xl:right-44 md:right-24 lg:right-[135px] lg:top-[59%] top-[61%] xl:top-[65%] 2xl:top-[59%] -translate-y-1/2 font0 xl:text-lg text-xs cursor-pointer lg:text-base">
+                    <button
+                        class="xl:w-[175px] lg:w-[155px] lg:h-[40px] w-[120px] bg-[#8d0d0d] text-white rounded-full h-[30px] xl:h-[45px] flex items-center justify-center gap-1 absolute right-18.75 xl:right-44 md:right-24 lg:right-[135px] lg:top-[59%] top-[61%] xl:top-[65%] 2xl:top-[59%] -translate-y-1/2 font0 xl:text-lg text-xs cursor-pointer lg:text-base">
                         مشاهده و خرید
                         <svg xmlns="http://www.w3.org/2000/svg" width="20" height="24" viewBox="0 0 24 24" fill="none"
                             stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
