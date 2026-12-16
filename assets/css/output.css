@@ -633,6 +633,9 @@
   .gap-x-3 {
     column-gap: calc(var(--spacing) * 3);
   }
+  .gap-x-3\.5 {
+    column-gap: calc(var(--spacing) * 3.5);
+  }
   .justify-self-end {
     justify-self: flex-end;
   }
@@ -698,6 +701,9 @@
   }
   .bg-\[\#f1ddde\] {
     background-color: #f1ddde;
+  }
+  .bg-\[\#f7eaeb\] {
+    background-color: #f7eaeb;
   }
   .bg-amber-50 {
     background-color: var(--color-amber-50);
