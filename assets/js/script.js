@@ -10,8 +10,8 @@ let flag1 = 0
 btn1.addEventListener('click', () => {
     if (flag1 == 0) {
         document.body.classList.add('dark')
-        proplem.classList.remove('text-[#720303]' , 'border' , 'border-[#720303]')
-        proplem.classList.add('text-white', 'border-[#ff0000ce]' , 'border-2')
+        proplem.classList.remove('text-[#720303]', 'border', 'border-[#720303]')
+        proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.add('hidden')
         sun.classList.remove('hidden')
         dayere.forEach(theme => {
@@ -34,8 +34,8 @@ btn1.addEventListener('click', () => {
         flag1 = 1
     } else {
         document.body.classList.remove('dark')
-        proplem.classList.add('text-[#720303]' , 'border' , 'border-[#720303]')
-        proplem.classList.remove('text-white', 'border-[#ff0000ce]' , 'border-2')
+        proplem.classList.add('text-[#720303]', 'border', 'border-[#720303]')
+        proplem.classList.remove('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.remove('hidden')
         sun.classList.add('hidden')
 
@@ -60,8 +60,8 @@ btn1.addEventListener('click', () => {
 const res = localStorage.getItem("theme")
 if (res == "dark") {
     document.body.classList.add('dark')
-    proplem.classList.remove('text-[#720303]' , 'border' , 'border-[#720303]')
-    proplem.classList.add('text-white', 'border-[#ff0000ce]' , 'border-2')
+    proplem.classList.remove('text-[#720303]', 'border', 'border-[#720303]')
+    proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
     dark.classList.add('hidden')
     sun.classList.remove('hidden')
     dayere.forEach(theme => {
@@ -120,24 +120,23 @@ document.addEventListener('scroll', () => {
 
 
 })
- 
 
- document.addEventListener('scroll', () => {
-   if (document.documentElement.scrollTop > 3000) {
-    dev.classList.remove('-right-100')
-    dev.classList.add('right-4')
 
-    
-}
-    
+document.addEventListener('scroll', () => {
+    if (document.documentElement.scrollTop > 3000) {
+        dev.classList.remove('-right-100')
+        dev.classList.add('right-4')
+
+
+    }
+
 
 })
 
 
-btnDev.addEventListener('click' , () => {
+btnDev.addEventListener('click', () => {
     dev.classList.add('hidden')
-    
+
 }
 )
 
-   
