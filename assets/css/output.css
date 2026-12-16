@@ -217,6 +217,9 @@
   .-top-2 {
     top: calc(var(--spacing) * -2);
   }
+  .top-1 {
+    top: var(--spacing);
+  }
   .top-1\/2 {
     top: calc(1 / 2 * 100%);
   }
@@ -241,6 +244,9 @@
   .right-8 {
     right: calc(var(--spacing) * 8);
   }
+  .right-18 {
+    right: calc(var(--spacing) * 18);
+  }
   .right-18\.75 {
     right: calc(var(--spacing) * 18.75);
   }
@@ -252,6 +258,12 @@
   }
   .order-last {
     order: 9999;
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
   }
   .mt-4 {
     margin-top: calc(var(--spacing) * 4);
@@ -267,6 +279,9 @@
   }
   .hidden {
     display: none;
+  }
+  .table {
+    display: table;
   }
   .h-3 {
     height: calc(var(--spacing) * 3);
@@ -292,11 +307,17 @@
   .h-12\.5 {
     height: calc(var(--spacing) * 12.5);
   }
+  .h-\[0px\] {
+    height: 0px;
+  }
   .h-\[2\.5px\] {
     height: 2.5px;
   }
   .h-\[16px\] {
     height: 16px;
+  }
+  .h-\[20px\] {
+    height: 20px;
   }
   .h-\[30px\] {
     height: 30px;
@@ -316,8 +337,29 @@
   .h-\[40px\] {
     height: 40px;
   }
+  .h-\[63px\] {
+    height: 63px;
+  }
   .h-\[65px\] {
     height: 65px;
+  }
+  .h-\[320px\] {
+    height: 320px;
+  }
+  .h-\[400px\] {
+    height: 400px;
+  }
+  .h-\[460px\] {
+    height: 460px;
+  }
+  .h-\[500p\[\]\] {
+    height: 500p[];
+  }
+  .h-\[500p\[x\]\] {
+    height: 500p[x];
+  }
+  .h-\[500px\] {
+    height: 500px;
   }
   .h-auto {
     height: auto;
@@ -343,6 +385,9 @@
   .w-10 {
     width: calc(var(--spacing) * 10);
   }
+  .w-12 {
+    width: calc(var(--spacing) * 12);
+  }
   .w-12\.5 {
     width: calc(var(--spacing) * 12.5);
   }
@@ -367,12 +412,22 @@
   .w-full {
     width: 100%;
   }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .-translate-y-1 {
+    --tw-translate-y: calc(var(--spacing) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
   .-translate-y-1\/2 {
     --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
     translate: var(--tw-translate-x) var(--tw-translate-y);
   }
   .cursor-pointer {
     cursor: pointer;
+  }
+  .resize {
+    resize: both;
   }
   .flex-col {
     flex-direction: column;
@@ -406,6 +461,12 @@
   }
   .gap-4 {
     gap: calc(var(--spacing) * 4);
+  }
+  .gap-x-2 {
+    column-gap: calc(var(--spacing) * 2);
+  }
+  .gap-x-2\.5 {
+    column-gap: calc(var(--spacing) * 2.5);
   }
   .gap-x-3 {
     column-gap: calc(var(--spacing) * 3);
@@ -485,6 +546,27 @@
   .object-cover {
     object-fit: cover;
   }
+  .object-fill {
+    object-fit: fill;
+  }
+  .object-scale-down {
+    object-fit: scale-down;
+  }
+  .object-\[0px\] {
+    object-position: 0px;
+  }
+  .object-\[10px\] {
+    object-position: 10px;
+  }
+  .object-\[60px\] {
+    object-position: 60px;
+  }
+  .object-bottom-right {
+    object-position: right bottom;
+  }
+  .object-center {
+    object-position: center;
+  }
   .p-1 {
     padding: var(--spacing);
   }
@@ -557,6 +639,13 @@
   .text-white {
     color: var(--color-white);
   }
+  .underline {
+    text-decoration-line: underline;
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
+  }
   .transition {
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -583,6 +672,9 @@
   }
   :is(.\*\:text-\[13px\] > *) {
     font-size: 13px;
+  }
+  :is(.\*\:text-\[14px\] > *) {
+    font-size: 14px;
   }
   :is(.\*\:transition-all > *) {
     transition-property: all;
@@ -783,6 +875,9 @@
     .lg\:px-2 {
       padding-inline: calc(var(--spacing) * 2);
     }
+    .lg\:px-5 {
+      padding-inline: calc(var(--spacing) * 5);
+    }
     .lg\:pb-0 {
       padding-bottom: 0px;
     }
@@ -796,6 +891,9 @@
     }
     .lg\:text-\[38\.5px\] {
       font-size: 38.5px;
+    }
+    :is(.lg\:\*\:text-\[19px\] > *) {
+      font-size: 19px;
     }
   }
   @media (width >= 80rem) {
@@ -949,6 +1047,11 @@ html {
   syntax: "*";
   inherits: false;
 }
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
 @property --tw-duration {
   syntax: "*";
   inherits: false;
@@ -1026,6 +1129,7 @@ html {
       --tw-translate-z: 0;
       --tw-border-style: solid;
       --tw-font-weight: initial;
+      --tw-outline-style: solid;
       --tw-duration: initial;
       --tw-shadow: 0 0 #0000;
       --tw-shadow-color: initial;
