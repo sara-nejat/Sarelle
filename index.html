@@ -13,9 +13,31 @@
 <body class="bg-amber-50/50">
 
     <header>
+        <div class="2xl:container 2xl:mx-auto px-4 lg:px-5 flex justify-between items-center gap-2  flex-wrap lg:flex-nowrap pb-4 mt-4 lg:mt-0 lg:pb-0 shrink-0 md:hidden">
+            <form role="search" action="/search" method="get"
+                class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full">
+
+                <label for="site-search" class="sr-only">جستجو در محصولات</label>
+
+                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-9 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
+           placeholder:text-gray-400 outline-none
+           focus:ring-2 focus:ring-[#490707ce] transition" />
+
+                <button type="submit" aria-label="جستجو" class="absolute end-2 top-1/2 -translate-y-1/2 grid place-items-center
+           w-7 h-7 md:w-9 md:h-9 rounded-full text-red-950 hover:bg-rose-100 transition
+           focus-visible:ring-2 focus-visible:ring-red-300 outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-4 h-4 md:w-5 md:h-5" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                    </svg>
+                </button>
+            </form></div>
 
         <div
             class="2xl:container 2xl:mx-auto px-4 lg:px-5 flex justify-between items-center gap-2  flex-wrap lg:flex-nowrap pb-4 mt-4 lg:mt-0 lg:pb-0 shrink-0">
+
+            
             <button id="btn2" class="lg:hidden">
                 <svg class="lg:w-[32px] lg:h-[32px] w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
                     fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -28,7 +50,7 @@
             <img src="assets/img/1796817681664.webp" class="w-auto h-[37px] md:w-auto md:h-28" alt="لوگو سارل">
 
             <form role="search" action="/search" method="get"
-                class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full">
+                class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full hidden lg:flex">
 
                 <label for="site-search" class="sr-only">جستجو در محصولات</label>
 
@@ -108,7 +130,7 @@
                 </svg>
             </p>
             <ul
-                class="lg:h-16 h-12 gap-x-2.5 lg:gap-x-7 flex items-center xl:gap-x-16 2xl:gap-x-20 2xl:w-[78%] md:gap-x-8 w-auto lg:w-[73%] xl:w-[76%] *:text-[14px] lg:*:text-[19px] xl:*:text-[22px] *:hover:text-[#720303] *:transition-all *:duration-300 *:hover:font-bold mb-4">
+                class="lg:h-16 h-12 gap-x-3 lg:gap-x-7 flex items-center xl:gap-x-16 2xl:gap-x-20 2xl:w-[78%] md:gap-x-8 w-auto lg:w-[73%] xl:w-[76%] *:text-[14px] lg:*:text-[19px] xl:*:text-[22px] *:hover:text-[#720303] *:transition-all *:duration-300 *:hover:font-bold mb-4">
                 <li id="p1"
                     class="text-[#720303] border flex justify-center items-center rounded-full lg:h-[40px] h-auto w-auto p-1 lg:p-0 xl:h-[43px] xl:w-[137px] md:p-2 border-[#720303] lg:w-[130px] font-bold">
                     <a href="#">صفحه اصلی</a>

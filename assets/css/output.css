@@ -844,8 +844,14 @@
   :is(.\*\:text-\[13px\] > *) {
     font-size: 13px;
   }
+  :is(.\*\:text-\[14\.5px\] > *) {
+    font-size: 14.5px;
+  }
   :is(.\*\:text-\[14px\] > *) {
     font-size: 14px;
+  }
+  :is(.\*\:text-\[15px\] > *) {
+    font-size: 15px;
   }
   :is(.\*\:transition-all > *) {
     transition-property: all;
@@ -909,6 +915,12 @@
     .md\:right-24 {
       right: calc(var(--spacing) * 24);
     }
+    .md\:flex {
+      display: flex;
+    }
+    .md\:hidden {
+      display: none;
+    }
     .md\:h-5 {
       height: calc(var(--spacing) * 5);
     }
@@ -944,6 +956,9 @@
     }
     .md\:w-full {
       width: 100%;
+    }
+    .md\:flex-1 {
+      flex: 1;
     }
     .md\:gap-x-8 {
       column-gap: calc(var(--spacing) * 8);
