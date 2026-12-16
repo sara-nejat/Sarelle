@@ -409,6 +409,12 @@
   .h-\[65px\] {
     height: 65px;
   }
+  .h-\[80\] {
+    height: 80;
+  }
+  .h-\[80px\] {
+    height: 80px;
+  }
   .h-\[320px\] {
     height: 320px;
   }
@@ -474,6 +480,9 @@
   }
   .w-\[50px\] {
     width: 50px;
+  }
+  .w-\[70px\] {
+    width: 70px;
   }
   .w-\[110px\] {
     width: 110px;
