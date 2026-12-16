@@ -13,120 +13,92 @@
 <body class="bg-amber-50/50">
 
     <header>
-        
-        <div dir="ltr"
-    class="2xl:container 2xl:mx-auto px-4 lg:px-5 grid grid-cols-3 items-center gap-2 pb-4 mt-4 lg:mt-0 lg:pb-0 lg:flex lg:flex-nowrap lg:justify-center">
 
-    <!-- سه آیکون سمت چپ -->
-    <div id="dayere" dir="ltr"
-        class="flex justify-start items-center gap-2 order-1 lg:order-0 lg:gap-5">
+        <div
+            class="2xl:container 2xl:mx-auto px-4 lg:px-5 flex justify-between items-center gap-2  flex-wrap lg:flex-nowrap pb-4 mt-4 lg:mt-0 lg:pb-0 shrink-0">
+            <button id="btn2" class="lg:hidden">
+                <svg class="lg:w-[32px] lg:h-[32px] w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 5h16" />
+                    <path d="M4 12h16" />
+                    <path d="M4 19h16" />
+                </svg>
+            </button>
 
-        <!-- حساب کاربری -->
-        <a href="#" class="w-9 h-9 flex items-center justify-center shrink-0">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="1.7"
-                stroke-linecap="round" stroke-linejoin="round"
-                class="w-6 h-6 lg:w-9 lg:h-9 bg-[#ece7e754] border border-[#cac9c9d7] rounded-full">
-                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
-                <circle cx="12" cy="7" r="4" />
-            </svg>
-        </a>
+            <img src="assets/img/1796817681664.webp" class="w-[50px] h-[60px] md:w-auto md:h-28" alt="لوگو سارل">
 
-        <!-- سبد خرید -->
-        <a href="#" class="relative w-9 h-9 flex items-center justify-center shrink-0">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor" stroke-width="1.7"
-                stroke-linecap="round" stroke-linejoin="round"
-                class="w-6 h-6 lg:w-9 lg:h-9 bg-[#ece7e754] rounded-full border border-[#cac9c9d7]">
-                <path d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z" />
-                <path d="M8 11V6a4 4 0 0 1 8 0v5" />
-            </svg>
+            <form role="search" action="/search" method="get"
+                class="relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full">
 
-            <span id="span"
-                class="absolute -top-1 -end-1 lg:-top-2 lg:-end-2 font-bold bg-[#ece7e754] border flex justify-center items-center border-[#cac9c9d7] text-[#6b0404] rounded-full w-4 h-4 lg:w-6 lg:h-6 text-center text-[9px] lg:text-base">
-                0
-            </span>
-        </a>
+                <label for="site-search" class="sr-only">جستجو در محصولات</label>
 
-        <!-- تغییر تم -->
-        <button id="btn1" class="w-9 h-9 flex items-center justify-center shrink-0">
-
-            <svg id="dark" xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.7" stroke-linecap="round"
-                stroke-linejoin="round"
-                class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-6 h-6 lg:w-9 lg:h-9 rounded-full">
-                <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" />
-            </svg>
-
-            <svg id="sun" xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="1.7" stroke-linecap="round"
-                stroke-linejoin="round"
-                class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-6 h-6 lg:w-9 lg:h-9 rounded-full hidden">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2" />
-                <path d="M12 20v2" />
-                <path d="m4.93 4.93 1.41 1.41" />
-                <path d="m17.66 17.66 1.41 1.41" />
-                <path d="M2 12h2" />
-                <path d="M20 12h2" />
-                <path d="m6.34 17.66-1.41 1.41" />
-                <path d="m19.07 4.93-1.41 1.41" />
-            </svg>
-
-        </button>
-    </div>
-
-    <!-- لوگوی وسط -->
-    <div class="flex justify-center items-center order-2 lg:order-0">
-        <img src="assets/img/1796817681664.webp"
-            class="w-[145px] h-auto md:w-[150px] lg:w-[130px] object-contain"
-            alt="لوگو سارل">
-    </div>
-
-    <!-- همبرگری سمت راست -->
-    <button id="btn2"
-        class="flex justify-end items-center w-9 h-9 order-3 lg:order-0 lg:hidden justify-self-end">
-        <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 5h16" />
-            <path d="M4 12h16" />
-            <path d="M4 19h16" />
-        </svg>
-    </button>
-
-    <!-- فرم جستجو بدون تغییر -->
-    <form role="search" action="/search" method="get"
-        class="
-
-relative lg:flex-1 lg:max-w-4xl lg:order-0 order-last w-full col-span-3">
-
-        <label for="site-search" class="sr-only">جستجو در محصولات</label>
-
-        <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-8 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
+                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-8 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
            placeholder:text-gray-400 outline-none
            focus:ring-2 focus:ring-[#490707ce] transition" />
 
-        <button type="submit" aria-label="جستجو" class="absolute end-2 top-1/2 -translate-y-1/2 grid place-items-center
+                <button type="submit" aria-label="جستجو" class="absolute end-2 top-1/2 -translate-y-1/2 grid place-items-center
            w-7 h-7 md:w-9 md:h-9 rounded-full text-red-950 hover:bg-rose-100 transition
            focus-visible:ring-2 focus-visible:ring-red-300 outline-none">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="w-4 h-4 md:w-5 md:h-5" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                    </svg>
+                </button>
+            </form>
+            <div id="dayere" class="flex justify-center gap-4 lg:gap-5">
+                <a href="#">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                        class="w-5 h-5 lg:w-9 lg:h-9 bg-[#ece7e754] border border-[#cac9c9d7] rounded-full">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                        <circle cx="12" cy="7" r="4" />
+                    </svg>
+                </a>
+                <a href="#" class="relative">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                        class="w-5 h-5 lg:w-9 lg:h-9 bg-[#ece7e754] rounded-full border border-[#cac9c9d7]">
+                        <path
+                            d="M2.048 18.566A2 2 0 0 0 4 21h16a2 2 0 0 0 1.952-2.434l-2-9A2 2 0 0 0 18 8H6a2 2 0 0 0-1.952 1.566z" />
+                        <path d="M8 11V6a4 4 0 0 1 8 0v5" />
+                    </svg>
+                    <span id="span"
+                        class="absolute -top-2 -inset-e-[4px] lg:-top-4 lg:-inset-e-2 font-bold bg-[#ece7e754] border flex justify-center items-center border-[#cac9c9d7] text-[#6b0404] rounded-full w-3 h-3 lg:w-6 lg:h-6 text-center text-[8px] lg:text-base">0</span>
+                </a>
 
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none"
-                viewBox="0 0 24 24" stroke-width="1.5"
-                stroke="currentColor" class="w-4 h-4 md:w-5 md:h-5"
-                aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round"
-                    d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
-            </svg>
-        </button>
-    </form>
 
-</div>
+                <button id="btn1">
+                    <svg id="dark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754]  w-5 h-5 lg:w-9 lg:h-9 rounded-full">
+                        <path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-
+
+.215.825-.004.803.401" />
+                    </svg>
+
+                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                        class="cursor-pointer border-[#cac9c9d7] border bg-[#ece7e754] w-5 h-5 lg:w-9 lg:h-9 rounded-full hidden">
+                        <circle cx="12" cy="12" r="4" />
+                        <path d="M12 2v2" />
+                        <path d="M12 20v2" />
+                        <path d="m4.93 4.93 1.41 1.41" />
+                        <path d="m17.66 17.66 1.41 1.41" />
+                        <path d="M2 12h2" />
+                        <path d="M20 12h2" />
+                        <path d="m6.34 17.66-1.41 1.41" />
+                        <path d="m19.07 4.93-1.41 1.41" />
+                    </svg>
+                </button>
 
 
-        <nav id="menu0" class="2xl:container 2xl:mx-auto px-2 overflow-x-hidden hidden justify-between font0 mt-1 lg:mt-0 lg:flex">
+            </div>
+        </div>
+
+
+        <nav id="menu0"
+            class="2xl:container 2xl:mx-auto px-2 overflow-x-hidden hidden justify-between font0 mt-1 lg:mt-0 lg:flex">
             <p
                 class=" cursor-pointer justify-between items-center p-7 font-bold bg-[#961212] text-white text-xl w-[320px] h-[40px] rounded-full hidden lg:flex lg:w-[260px] xl:w-[280px] mb-4">
                 دسته بندی محصولات
