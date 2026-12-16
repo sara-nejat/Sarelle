@@ -435,6 +435,9 @@
   .h-\[0px\] {
     height: 0px;
   }
+  .h-\[00px\] {
+    height: 00px;
+  }
   .h-\[2\.5px\] {
     height: 2.5px;
   }
@@ -539,6 +542,9 @@
   }
   .h-\[950px\] {
     height: 950px;
+  }
+  .h-\[5500px\] {
+    height: 5500px;
   }
   .h-auto {
     height: auto;
@@ -797,8 +803,20 @@
   .bg-\[\#f1ddde\] {
     background-color: #f1ddde;
   }
+  .bg-\[\#f7e0e3\] {
+    background-color: #f7e0e3;
+  }
+  .bg-\[\#f7e8ea\] {
+    background-color: #f7e8ea;
+  }
   .bg-\[\#f7eaeb\] {
     background-color: #f7eaeb;
+  }
+  .bg-\[\#f8e3e5\] {
+    background-color: #f8e3e5;
+  }
+  .bg-\[\#fae7e9\] {
+    background-color: #fae7e9;
   }
   .bg-\[\#fcf4f5\] {
     background-color: #fcf4f5;
