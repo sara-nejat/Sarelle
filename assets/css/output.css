@@ -274,6 +274,9 @@
   .h-4 {
     height: calc(var(--spacing) * 4);
   }
+  .h-5 {
+    height: calc(var(--spacing) * 5);
+  }
   .h-6 {
     height: calc(var(--spacing) * 6);
   }
@@ -301,6 +304,9 @@
   .h-\[36px\] {
     height: 36px;
   }
+  .h-\[37px\] {
+    height: 37px;
+  }
   .h-\[38px\] {
     height: 38px;
   }
@@ -324,6 +330,9 @@
   }
   .w-4 {
     width: calc(var(--spacing) * 4);
+  }
+  .w-5 {
+    width: calc(var(--spacing) * 5);
   }
   .w-6 {
     width: calc(var(--spacing) * 6);
