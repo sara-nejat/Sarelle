@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sarelle</title>
     <link rel="icon" href="assets/img/1796817681664.webp">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
     <!-- Tailwind CSS link -->
     <link rel="stylesheet" href="assets/css/output.css">
 </head>
@@ -20,7 +21,7 @@
 
                 <label for="site-search" class="sr-only">جستجو در محصولات</label>
 
-                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-8 md:h-13 rounded-full bg-[#fcf4f5] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
+                <input id="site-search" type="search" name="q" placeholder="جستجو برای محصولات" class="w-full h-8 md:h-13 rounded-full bg-[#f1ddde] ps-4 pe-10 md:ps-5 md:pe-12 text-base md:text-lg
            placeholder:text-gray-400 outline-none
            focus:ring-2 focus:ring-[#490707ce] transition" />
 
@@ -152,10 +153,10 @@
             <div class="2xl:container 2xl:mx-auto overflow-hidden px-2 relative ">
 
                 <img src="assets/img/file_00000000966482108984fdd66eb296f2.webp" alt="عکس با تم لباس فروشگاه"
-                    class="w-auto object-cover object-bottom-right 2xl:h-[710px] lg:h-full rounded-2xl hidden lg:flex">
+                    class="w-auto  object-left 2xl:h-[710px] lg:h-full rounded-2xl hidden lg:flex">
                 <img src="assets/img/file_00000000393882438c9eafbb209d4a26.webp" alt="عکس با تم لباس فروشگاه"
-                    class="w-full object-cover 2xl:h-[710px] lg:h-full  h-[550px] rounded-2xl lg:hidden">
-                <div class=" flex flex-col items-start gap-3">
+                    class="w-full object-cover lg:h-full  h-[550px] rounded-2xl lg:hidden">
+                <div class="flex flex-col items-start gap-3">
 
                     <h1
                         class="absolute lg:right-11 right-7 top-[31%] -translate-y-1/2 font0 text-[#720303] xl:text-5xl text-xl lg:text-[38.5px] md:text-[29px]">
@@ -191,14 +192,283 @@
 
             </div>
         </section>
+
+
+
+        <section>
+
+            <div class="2xl:container 2xl:mx-auto px-4 lg:px-5 ">
+                <div class="mt-10 font2 gap-2 flex flex-col">
+                    <h2 class="text-xl lg:text-4xl font-bold">دسته بندی محصولات</h2>
+                    <p class="text-xs lg:text-[19px] text-[#720303]">مدل مورد نظرتان را سریع پیدا کنید</p>
+                </div>
+
+                <div class="swiper mt-12">
+                    <div class="swiper-wrapper pb-10 *:bg-[#e9e9e6af] [&_div]:rounded-2xl ">
+
+
+                        <div class="swiper-slide ">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_0000000096588246b58cb88da22d949d.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>دامن</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center  gap-5 h-[450px]">
+                                <img src="assets/img/file_0000000050c482108fae136928e968ef.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>تخفیف دار ها</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_00000000897081f482e9d5ab399483a7.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>پیراهن</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide relative">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_000000007f2082109a001a45bac13e76.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>پرفروش ها</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide ">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_000000008e588210808005bbeee65e55.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>بلوز</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_0000000021308210badc01ee8229e96a.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>بادی</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_00000000215c81f48782c295e77d772b.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>لگ ها</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_00000000f63c8210af801bd404a421a3.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>شورتک</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_0000000084d48210aaa289c9cb889a10.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>کلاه</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_000000005f408210a7a186a58120a8ac.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>ست خونگی</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_0000000088c88210ac7517c0b309c1c3.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>جوراب</h3>
+                                </a>
+                            </article>
+                        </div>
+                        <div class="swiper-slide">
+                            <article class="flex flex-col justify-center items-center text-center gap-5 h-[450px]">
+                                <img src="assets/img/file_00000000ce2c8210979597af64f8177b.webp" alt=""
+                                    class="w-full object-contain aspect-square  p-4">
+                                <a href="#"
+                                    class="flex items-center justify-center w-fit px-5 bg-white text-[#800202] text-[22px] font2 font-bold h-12  rounded-full border border-[#720303] border-b-2 hover:scale-95 transition-all duration-300">
+                                    <h3>دستکش</h3>
+                                </a>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <section>
+  <div class="2xl:container 2xl:mx-auto overflow-hidden px-2">
+    <div class="flex flex-col lg:flex-row lg:items-center bg-linear-to-r from-[#440000] via-[#8f0101] to-[#af0808] rounded-4xl mt-10 overflow-hidden lg:h-[550px]">
+
+      <div class="flex flex-col justify-center items-start font2 gap-4 lg:gap-10 p-6 lg:px-14 w-full lg:w-[35%]">
+        <span class="font-bold w-fit px-4 py-2 rounded-full bg-red-200 text-[#640202]">تا ۷۰٪ تخفیف</span>
+        <h2 class="text-3xl lg:text-6xl leading-normal text-white">پیشنهاد شگفت‌انگیز</h2>
+        <p class="text-base text-[#d4d1d1]">فقط تا پایان این هفته</p>
+        <a href="#" class="flex items-center justify-center gap-2 w-44 h-14 font-bold text-lg rounded-full bg-red-200 text-[#640202]">
+          مشاهده همه
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#640202" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="swiper offer-swiper w-full min-w-0 lg:flex-1 px-4 py-6 lg:py-10">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۱۰٪</span>
+              <a href="#"><img src="assets/img/s1/file_0000000073888210a8aee03df83a84c1.webp" alt="بلوز آف شولدر زنانه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">بلوز آف شولدر زنانه</h3>
+                <del class="text-sm text-stone-400">۱,۲۰۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۰۸۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۱۳٪</span>
+              <a href="#"><img src="assets/img/s1/file_0000000043d08210ad5a46a4ff618bbf.webp" alt="بلوز زنانه پنبه آستین‌دار" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">بلوز زنانه پنبه آستین‌دار</h3>
+                <del class="text-sm text-stone-400">۱,۵۸۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۳۸۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۸٪</span>
+              <a href="#"><img src="assets/img/s1/file_000000007b5882109ee9c2809de9f0d3.webp" alt="بلوز زنانه یقه ایستاده" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">بلوز زنانه یقه ایستاده</h3>
+                <del class="text-sm text-stone-400">۱,۱۸۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۰۸۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px
+
+-2 py-1">-۱۵٪</span>
+              <a href="#"><img src="assets/img/s1/file_00000000eb988210906bbed63f18fed9.webp" alt="بلوز زنانه یقه خشتی پنبه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">بلوز زنانه یقه خشتی پنبه</h3>
+                <del class="text-sm text-stone-400">۱,۳۵۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۱۵۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۱۶٪</span>
+              <a href="#"><img src="assets/img/s1/file_00000000677c821095295276787542bc.webp" alt="شلوار بگ زنانه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">شلوار بگ زنانه</h3>
+                <del class="text-sm text-stone-400">۱,۸۸۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۵۸۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۱۲٪</span>
+              <a href="#"><img src="assets/img/s1/file_000000000d508210902d0a9d9d7fe7b4.webp" alt="تاپ نخ پنبه زنانه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">تاپ نخ پنبه زنانه</h3>
+                <del class="text-sm text-stone-400">۹۸۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۸۶۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۲۰٪</span>
+              <a href="#"><img src="assets/img/s1/file_0000000008ec8210b893eb70c3174f51.webp" alt="پیراهن مجلسی زنانه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">پیراهن مجلسی زنانه</h3>
+                <del class="text-sm text-stone-400">۲,۲۰۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۱,۷۶۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-slide h-auto w-[60%] sm:w-[40%] lg:w-[28%] xl:w-[23%]">
+            <article class="font0 relative flex flex-col h-full bg-white rounded-xl overflow-hidden">
+              <span class="absolute top-2 inset-s-2 bg-red-600 text-white text-xs rounded-full px-2 py-1">-۹٪</span>
+              <a href="#"><img src="assets/img/s1/file_00000000e4108210be01cf19852e2f86.webp" alt="ست خونگی زنانه" width="300" height="400" loading="lazy" class="w-full aspect-3/4 object-contain"></a>
+              <div class="flex flex-col gap-1 p-3">
+                <h3 class="text-base lg:text-lg leading-7 line-clamp-2">ست خونگی زنانه</h3>
+                <del class="text-sm text-stone-400">۷۵۰,۰۰۰ تومان</del>
+                <span class="text-lg lg:text-xl font-bold text-[#8B0A1A]">۶۸۰,۰۰۰ تومان</span>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+<div class="swiper-pagination offer-pagination static! mt-6"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
     </main>
+
+
     <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
     <br>
 
     <!--mianbor-->
 
     <div id="dev"
-        class="transition-all duration-500 w-[290px] h-[65px] bg-[#7c0202] border-3 border-[#290606] rounded-2xl fixed bottom-36 -right-100 flex justify-between items-center text-white p-4 text-2xl gap-3 font0">
+        class="z-10 transition-all duration-500 w-[290px] h-[65px] bg-[#7c0202] border-3 border-[#290606] rounded-2xl fixed bottom-36 -right-100 flex justify-between items-center text-white p-4 text-2xl gap-3 font0">
         <button id="btn-dev"
             class="cursor-pointer  text-5xl text-[#5c0000] bg-amber-50 border-2  border-[#300000] rounded-[8px] w-[40px] h-[40px]"><span
                 class="relative -top-1">&times;</span></button>
@@ -206,7 +476,7 @@
 
     </div>
 
-    <a href="#" id="fixe-up" class=" w-12.5 h-12.5  items-center justify-center fixed bottom-4 right-4 hidden">
+    <a href="#" id="fixe-up" class=" w-12.5 h-12.5  items-center justify-center fixed bottom-4 right-4 hidden z-10">
         <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#4a0000"
             stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
             class="border border-[#380101] rounded-full">
@@ -216,7 +486,7 @@
 
 
     <footer></footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
     <script src="assets/js/script.js"></script>
 </body>
 

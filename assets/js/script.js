@@ -140,3 +140,59 @@ btnDev.addEventListener('click', () => {
 }
 )
 
+
+////scrol
+
+const img = document.querySelectorAll(".swiper img")
+const swiper = new Swiper('.swiper', {
+    slidesPerView: 2.2,
+    spaceBetween: 12,
+    pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+    },
+    breakpoints: {
+        768: {
+            slidesPerView: 3.2,
+            spaceBetween: 16,
+        },
+        1024: {
+            slidesPerView: 4.5,
+            spaceBetween: 20,
+        },
+    },
+});
+
+
+img.forEach(at => {
+    at.setAttribute(
+        'loading', 'lazy'
+    )
+});
+
+let value = ['دامن', 'لباس های تخفیف خورده', 'پیراهن های شیک', 'پرفروش ترین لباس ها', 'بلوز های مجلسی و بیرونی', 'انواع بادی های شیک', 'لگ تو کرکی و ساده', 'شورتک مجلسی', 'کلاه کلاسیک', 'ست خونگی', 'جوراب مجلسی', 'دستکش مجلسی']
+
+img.forEach((at2, s) => {
+    at2.setAttribute(
+        "alt",
+        value[s]
+    )
+});
+
+////scroll2
+
+const offerSwiper = new Swiper('.offer-swiper', {
+  slidesPerView: 'auto',
+  slidesPerGroup: 1,
+  spaceBetween: 12,
+  observer: true,
+  observeParents: true,
+  pagination: {
+    el: '.offer-pagination',
+    clickable: true,
+  },
+  breakpoints: {
+    1024: { spaceBetween: 14 },
+    1280: { spaceBetween: 16 },
+  },
+});
