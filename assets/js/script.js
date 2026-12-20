@@ -6,6 +6,7 @@ const proplem = document.querySelector('#p1')
 const span = document.querySelector('#span')
 const dayere = document.querySelectorAll("#dayere a svg , span , #btn1 svg")
 const search = document.querySelector('#site-search')
+const tw = document.querySelectorAll('#tw div h3')
 let flag1 = 0
 btn1.addEventListener('click', () => {
     if (flag1 == 0) {
@@ -14,6 +15,11 @@ btn1.addEventListener('click', () => {
         proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.add('hidden')
         sun.classList.remove('hidden')
+        
+tw.forEach(t => {
+    t.classList.remove('text-[#710606]')
+    t.classList.add('text-white')
+});
         dayere.forEach(theme => {
             theme.classList.remove('bg-[#ece7e754]',
                 'border',
@@ -38,7 +44,10 @@ btn1.addEventListener('click', () => {
         proplem.classList.remove('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.remove('hidden')
         sun.classList.add('hidden')
-
+tw.forEach(t => {
+    t.classList.add('text-[#710606]')
+    t.classList.remove('text-white')
+});
         dayere.forEach(theme => {
             theme.classList.add('bg-[#ece7e754]',
                 'border',
@@ -63,7 +72,12 @@ if (res == "dark") {
     proplem.classList.remove('text-[#720303]', 'border', 'border-[#720303]')
     proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
     dark.classList.add('hidden')
+    
     sun.classList.remove('hidden')
+    tw.forEach(t => {
+    t.classList.remove('text-[#710606]')
+    t.classList.add('text-white')
+});
     dayere.forEach(theme => {
         theme.classList.remove('bg-[#ece7e754]',
             'border',
@@ -123,20 +137,15 @@ document.addEventListener('scroll', () => {
 
 
 document.addEventListener('scroll', () => {
-    if (document.documentElement.scrollTop > 3000) {
-        dev.classList.remove('-right-100')
+    if (document.documentElement.scrollTop > 160) {
+        dev.classList.remove('-right-300')
         dev.classList.add('right-4')
-
-
     }
-
-
 })
 
 
 btnDev.addEventListener('click', () => {
     dev.classList.add('hidden')
-
 }
 )
 
@@ -196,3 +205,12 @@ const offerSwiper = new Swiper('.offer-swiper', {
     1280: { spaceBetween: 16 },
   },
 });
+
+
+
+
+const tw1 = document.querySelectorAll('#tw1 a svg')
+tw1.forEach(t1 => {
+    t1.classList.add('text-black')
+});
+
