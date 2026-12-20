@@ -15,11 +15,11 @@ btn1.addEventListener('click', () => {
         proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.add('hidden')
         sun.classList.remove('hidden')
-        
-tw.forEach(t => {
-    t.classList.remove('text-[#710606]')
-    t.classList.add('text-white')
-});
+
+        tw.forEach(t => {
+            t.classList.remove('text-[#710606]')
+            t.classList.add('text-white')
+        });
         dayere.forEach(theme => {
             theme.classList.remove('bg-[#ece7e754]',
                 'border',
@@ -44,10 +44,10 @@ tw.forEach(t => {
         proplem.classList.remove('text-white', 'border-[#ff0000ce]', 'border-2')
         dark.classList.remove('hidden')
         sun.classList.add('hidden')
-tw.forEach(t => {
-    t.classList.add('text-[#710606]')
-    t.classList.remove('text-white')
-});
+        tw.forEach(t => {
+            t.classList.add('text-[#710606]')
+            t.classList.remove('text-white')
+        });
         dayere.forEach(theme => {
             theme.classList.add('bg-[#ece7e754]',
                 'border',
@@ -72,12 +72,12 @@ if (res == "dark") {
     proplem.classList.remove('text-[#720303]', 'border', 'border-[#720303]')
     proplem.classList.add('text-white', 'border-[#ff0000ce]', 'border-2')
     dark.classList.add('hidden')
-    
+
     sun.classList.remove('hidden')
     tw.forEach(t => {
-    t.classList.remove('text-[#710606]')
-    t.classList.add('text-white')
-});
+        t.classList.remove('text-[#710606]')
+        t.classList.add('text-white')
+    });
     dayere.forEach(theme => {
         theme.classList.remove('bg-[#ece7e754]',
             'border',
@@ -191,19 +191,19 @@ img.forEach((at2, s) => {
 ////scroll2
 
 const offerSwiper = new Swiper('.offer-swiper', {
-  slidesPerView: 'auto',
-  slidesPerGroup: 1,
-  spaceBetween: 12,
-  observer: true,
-  observeParents: true,
-  pagination: {
-    el: '.offer-pagination',
-    clickable: true,
-  },
-  breakpoints: {
-    1024: { spaceBetween: 14 },
-    1280: { spaceBetween: 16 },
-  },
+    slidesPerView: 'auto',
+    slidesPerGroup: 1,
+    spaceBetween: 12,
+    observer: true,
+    observeParents: true,
+    pagination: {
+        el: '.offer-pagination',
+        clickable: true,
+    },
+    breakpoints: {
+        1024: { spaceBetween: 14 },
+        1280: { spaceBetween: 16 },
+    },
 });
 
 
